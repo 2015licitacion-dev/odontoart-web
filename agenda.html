@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda tu cita · ODONTOART Odontología a domicilio</title>
+<meta name="description" content="Agenda tu cita con la Dra. Andrea Rojas Gómez, odontóloga de ODONTOART. Elige el día y la hora para tu visita odontológica a domicilio en Mosquera, Madrid, Funza y Facatativá.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .agenda-page-main{ padding-top: clamp(2.2rem, 5vw, 3.5rem); }
+  .agenda-breadcrumb{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink-soft);
+    text-decoration: none;
+    margin-bottom: 1.6rem;
+  }
+  .agenda-breadcrumb:hover{ color: var(--eucalyptus-dark); }
+  .agenda-breadcrumb svg{ width: 16px; height: 16px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html#inicio" class="brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Logo ODONTOART: muela domiciliaria">
+        <circle class="ring" cx="50" cy="50" r="46"/>
+        <circle class="ring-dot ring-dot-a" cx="50" cy="4" r="2.6"/>
+        <circle class="ring-dot ring-dot-b" cx="96" cy="50" r="2.6"/>
+        <circle class="ring-dot ring-dot-a" cx="50" cy="96" r="2.6"/>
+        <circle class="ring-dot ring-dot-b" cx="4" cy="50" r="2.6"/>
+        <path class="tooth-house" d="M32,90 C12,72 10,50 22,38 L50,20 L78,38 C90,50 88,72 68,90 L50,72 L32,90 Z"/>
+        <path class="eave" d="M22,38 L15,38"/>
+        <path class="eave" d="M78,38 L85,38"/>
+      </svg>
+      <span class="brand-word">ODONTO<span>ART</span></span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="index.html#cobertura">Cobertura</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="https://wa.me/573132968101?text=Hola%2C%20quiero%20agendar%20una%20visita%20odontol%C3%B3gica%20a%20domicilio" target="_blank" rel="noopener">
+      <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.82L2 22l5.42-1.34a9.87 9.87 0 0 0 4.62 1.15h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.02c-.24.68-1.18 1.25-1.94 1.41-.53.11-1.21.19-3.52-.75-2.95-1.22-4.85-4.19-5-4.39-.14-.19-1.2-1.6-1.2-3.05 0-1.46.75-2.17 1.02-2.47.24-.27.61-.39.98-.39.12 0 .23 0 .32.01.28.01.42-.02.65.5.28.66.95 2.26 1.03 2.42.08.16.13.35.02.56-.1.2-.16.32-.31.5-.15.17-.32.39-.46.52-.15.15-.31.31-.14.61.18.31.79 1.29 1.7 2.09 1.17 1.03 2.15 1.36 2.47 1.51.24.11.53.09.72-.12.24-.27.55-.71.86-1.15.22-.31.5-.35.83-.23.34.12 2.16 1.02 2.53 1.2.37.19.62.28.71.44.09.16.09.9-.15 1.79Z"/></svg>
+      WhatsApp
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="agenda-page-main">
+
+  <!-- AGENDA -->
+  <section class="agenda-section" id="agenda">
+    <div class="container">
+      <a class="agenda-breadcrumb" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18 9 12l6-6"/></svg>
+        Volver al inicio
+      </a>
+      <div class="section-head reveal">
+        <span class="eyebrow">Agenda</span>
+        <h2>Reserva tu cita con la Dra. Andrea Rojas Gómez</h2>
+        <p>Elige el día y la hora que mejor te funcione. Confirmamos contigo por WhatsApp antes de tu visita a domicilio.</p>
+      </div>
+      <div class="agenda-card reveal">
+        <div class="agenda-doctor">
+          <div class="agenda-doctor-photo">
+            <img src="andrea-doctora.webp" alt="Dra. Andrea Rojas Gómez, odontóloga de ODONTOART">
+          </div>
+          <div class="agenda-doctor-info">
+            <h3>Dra. Andrea Rojas Gómez
+              <svg class="agenda-verified" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" role="img"><title>Disponible para citas</title><path d="M12 2 14.6 4.2 18 3.6 18.9 7 22 8.5 20.6 11.8 22 15.1 18.9 16.6 18 20 14.6 19.4 12 21.6 9.4 19.4 6 20 5.1 16.6 2 15.1 3.4 11.8 2 8.5 5.1 7 6 3.6 9.4 4.2Z"/><path d="M8.5 12.2 10.8 14.5 15.5 9.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </h3>
+            <p class="agenda-doctor-role">Odontóloga general</p>
+            <div class="agenda-doctor-tag">
+              <span class="dot-ring"></span>
+              <span>Visita domiciliaria · Mosquera, Madrid, Funza, Facatativá</span>
+            </div>
+            <p class="agenda-doctor-note">Selecciona un espacio disponible y te contactaremos por WhatsApp para confirmar tu cita.</p>
+          </div>
+        </div>
+        <div class="agenda-calendar">
+          <div class="agenda-grid" id="agenda-grid">
+            <!-- Generado por JS: encabezado de días + filas de horas -->
+          </div>
+        </div>
+      </div>
+      <p class="agenda-note reveal">¿Prefieres agendar directamente? <a href="https://wa.me/573132968101?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20la%20Dra.%20Andrea%20Rojas%20G%C3%B3mez" target="_blank" rel="noopener">Escríbenos por WhatsApp →</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Logo ODONTOART: muela domiciliaria">
+        <circle class="ring" cx="50" cy="50" r="46"/>
+        <circle class="ring-dot ring-dot-a" cx="50" cy="4" r="2.6"/>
+        <circle class="ring-dot ring-dot-b" cx="96" cy="50" r="2.6"/>
+        <circle class="ring-dot ring-dot-a" cx="50" cy="96" r="2.6"/>
+        <circle class="ring-dot ring-dot-b" cx="4" cy="50" r="2.6"/>
+        <path class="tooth-house" d="M32,90 C12,72 10,50 22,38 L50,20 L78,38 C90,50 88,72 68,90 L50,72 L32,90 Z"/>
+        <path class="eave" d="M22,38 L15,38"/>
+        <path class="eave" d="M78,38 L85,38"/>
+      </svg>
+      <span>ODONTOART</span>
+    </div>
+    <div class="footer-meta">
+      <p>Odontología a domicilio · Mosquera, Madrid, Funza, Facatativá y Bogotá</p>
+      <p>© <span id="year"></span> ODONTOART. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="agenda.js"></script>
+
+</body>
+</html>
