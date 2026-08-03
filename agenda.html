@@ -8,10 +8,10 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-  .agenda-page-main{ padding-top: clamp(2.2rem, 5vw, 3.5rem); }
+  .agenda-page-main{ padding-top: clamp(0.75rem, 1.6vw, 1.15rem); }
   .agenda-breadcrumb{
     display: inline-flex;
     align-items: center;
@@ -31,22 +31,16 @@
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html#inicio" class="brand">
-      <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Logo ODONTOART: muela domiciliaria">
-        <circle class="ring" cx="50" cy="50" r="46"/>
-        <circle class="ring-dot ring-dot-a" cx="50" cy="4" r="2.6"/>
-        <circle class="ring-dot ring-dot-b" cx="96" cy="50" r="2.6"/>
-        <circle class="ring-dot ring-dot-a" cx="50" cy="96" r="2.6"/>
-        <circle class="ring-dot ring-dot-b" cx="4" cy="50" r="2.6"/>
-        <path class="tooth-house" d="M32,90 C12,72 10,50 22,38 L50,20 L78,38 C90,50 88,72 68,90 L50,72 L32,90 Z"/>
-        <path class="eave" d="M22,38 L15,38"/>
-        <path class="eave" d="M78,38 L85,38"/>
-      </svg>
-      <span class="brand-word">ODONTO<span>ART</span></span>
+      <img class="brand-logo" src="logo-oa-icon-web.png" alt="Logo ODONTOART" width="754" height="743">
+      <span class="brand-text">
+        <span class="brand-word">ODONTOART</span>
+        <span class="brand-tag">— Atención dental domiciliaria —</span>
+      </span>
     </a>
     <nav class="main-nav" id="main-nav">
       <ul>
         <li><a href="index.html#servicios">Servicios</a></li>
-        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="agenda.html" class="nav-agenda">Agenda</a></li>
         <li><a href="index.html#cobertura">Cobertura</a></li>
         <li><a href="index.html#contacto">Contacto</a></li>
       </ul>
@@ -133,17 +127,11 @@
 <footer>
   <div class="container footer-inner">
     <div class="footer-brand">
-      <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Logo ODONTOART: muela domiciliaria">
-        <circle class="ring" cx="50" cy="50" r="46"/>
-        <circle class="ring-dot ring-dot-a" cx="50" cy="4" r="2.6"/>
-        <circle class="ring-dot ring-dot-b" cx="96" cy="50" r="2.6"/>
-        <circle class="ring-dot ring-dot-a" cx="50" cy="96" r="2.6"/>
-        <circle class="ring-dot ring-dot-b" cx="4" cy="50" r="2.6"/>
-        <path class="tooth-house" d="M32,90 C12,72 10,50 22,38 L50,20 L78,38 C90,50 88,72 68,90 L50,72 L32,90 Z"/>
-        <path class="eave" d="M22,38 L15,38"/>
-        <path class="eave" d="M78,38 L85,38"/>
-      </svg>
-      <span>ODONTOART</span>
+      <img class="brand-logo" src="logo-oa-icon-web.png" alt="Logo ODONTOART" width="754" height="743">
+      <span class="brand-text">
+        <span class="brand-word">ODONTOART</span>
+        <span class="brand-tag">— Atención dental domiciliaria —</span>
+      </span>
     </div>
     <div class="footer-meta">
       <p>Odontología a domicilio · Mosquera, Madrid, Funza, Facatativá y Bogotá</p>

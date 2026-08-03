@@ -9,9 +9,14 @@
     --coral: #E2572E;
     --coral-dark: #C4471F;
     --sand: #C9A265;
+    --logo-navy: #0B1E52;
+    --logo-navy-dark: #071238;
+    --logo-teal: #0B93A8;
+    --logo-teal-dark: #077384;
 
     --font-display: "Fraunces", Georgia, serif;
     --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-brand: "Poppins", "Century Gothic", var(--font-body);
 
     --container: 1160px;
     --radius-lg: 28px;
@@ -105,6 +110,13 @@
 
   .btn-icon{ width: 18px; height: 18px; flex-shrink: 0; }
 
+  .nav-cta{
+    padding: 0.6rem 1.15rem;
+    font-size: 0.85rem;
+    gap: 0.45rem;
+  }
+  .nav-cta .btn-icon{ width: 15px; height: 15px; }
+
   /* ---------- Header ---------- */
   .site-header{
     position: sticky;
@@ -126,101 +138,69 @@
   .brand{
     display: flex;
     align-items: center;
-    gap: 0.7rem;
+    gap: 0.85rem;
     text-decoration: none;
   }
 
-  /* ---------- Logo mark: muela domiciliaria ---------- */
-  .brand-mark{
-    width: 48px;
-    height: 48px;
+  /* ---------- Logo: ícono OA (imagen, sin texto incrustado) ---------- */
+  .brand-logo{
+    height: clamp(64px, 6.5vw, 88px);
+    width: auto;
     flex-shrink: 0;
-    overflow: visible;
-    color: var(--ink);
+    display: block;
     transition: transform 0.35s ease, filter 0.35s ease;
   }
-  .footer-brand .brand-mark{ width: 34px; height: 34px; }
+  .footer-brand .brand-logo{ height: clamp(88px, 9vw, 120px); }
 
-  .brand-mark .ring{
-    fill: none;
-    stroke: var(--sand);
-    stroke-width: 2;
-    stroke-dasharray: 1 7.2;
-    stroke-linecap: round;
-    transform-origin: 50px 50px;
-    animation: ring-spin 48s linear infinite;
-  }
-  .brand-mark .ring-dot-a{ fill: var(--eucalyptus); }
-  .brand-mark .ring-dot-b{ fill: var(--coral); }
-  .brand-mark .ring-dot{
-    transform-origin: 50px 50px;
-    transition: r 0.3s ease;
-  }
-  .brand-mark .tooth-house{
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 5;
-    stroke-linejoin: round;
-    stroke-linecap: round;
-    stroke-dasharray: 340;
-    stroke-dashoffset: 340;
-    animation: draw-in 1.3s ease-out 0.15s forwards;
-  }
-  .brand-mark .eave{
-    stroke: currentColor;
-    stroke-width: 5;
-    stroke-linecap: round;
-    stroke-dasharray: 12;
-    stroke-dashoffset: 12;
-    animation: draw-in 0.4s ease-out 1.1s forwards;
-  }
-
-  @keyframes ring-spin{ to{ transform: rotate(360deg); } }
-  @keyframes draw-in{ to{ stroke-dashoffset: 0; } }
-  @keyframes dot-pulse{
-    0%, 100%{ transform: scale(1); }
-    50%{ transform: scale(1.6); }
-  }
-
-  .brand:hover .brand-mark{ transform: translateY(-1px) scale(1.05); }
-  .brand:hover .brand-mark .ring{ animation-duration: 7s; }
-  .brand:hover .brand-mark .ring-dot{ animation: dot-pulse 1s ease-in-out infinite; }
-  .brand:focus-visible .brand-mark{ transform: translateY(-1px) scale(1.05); }
+  .brand:hover .brand-logo,
+  .brand:focus-visible .brand-logo{ transform: translateY(-1px) scale(1.04); }
 
   @media (prefers-reduced-motion: reduce){
-    .brand-mark .ring{ animation: none; }
-    .brand-mark .tooth-house,
-    .brand-mark .eave{ animation: none; stroke-dashoffset: 0; }
-    .brand:hover .brand-mark .ring-dot{ animation: none; }
+    .brand:hover .brand-logo{ transform: none; }
+  }
+
+  /* ---------- Texto de marca: ODONTOART + línea de servicio ---------- */
+  .brand-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    line-height: 1;
+    text-align: center;
   }
 
   .brand-word{
-    position: relative;
-    display: inline-block;
-    font-family: var(--font-display);
+    font-family: var(--font-brand);
     font-weight: 700;
-    font-size: clamp(1.5rem, 1.1rem + 1.3vw, 2rem);
-    letter-spacing: 0.005em;
-    color: var(--ink);
-    transition: color 0.35s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    font-size: clamp(1.9rem, 3.9vw, 3rem);
+    line-height: 1;
+    color: var(--logo-navy);
+    background: linear-gradient(100deg, var(--logo-navy) 10%, var(--logo-teal) 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 3px 10px rgba(7, 18, 56, 0.22);
+    transition: filter 0.35s ease;
   }
-  .brand-word span{
-    color: var(--coral);
-    transition: color 0.35s ease;
+  .footer-brand .brand-word{ font-size: clamp(2rem, 4.1vw, 3.2rem); }
+
+  .brand-tag{
+    font-family: var(--font-brand);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: clamp(0.6rem, 0.85vw, 0.74rem);
+    letter-spacing: 0.16em;
+    color: var(--logo-teal-dark);
   }
-  .brand-word::after{
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -3px;
-    width: 0%;
-    height: 2px;
-    background-image: repeating-linear-gradient(to right, var(--eucalyptus) 0 6px, transparent 6px 11px);
-    transition: width 0.5s ease;
+
+  .brand:hover .brand-word{ filter: brightness(1.08); }
+
+  @media (max-width: 560px){
+    .brand-tag{ display: none; }
+    .brand-word{ font-size: clamp(1.4rem, 6vw, 1.8rem); }
   }
-  .brand:hover .brand-word{ color: var(--eucalyptus-dark); }
-  .brand:hover .brand-word span{ color: var(--coral-dark); }
-  .brand:hover .brand-word::after{ width: 100%; }
 
   .main-nav{
     display: flex;
@@ -246,6 +226,32 @@
     transition: color 0.15s ease, border-color 0.15s ease;
   }
   .main-nav a:hover{ color: var(--ink); border-color: var(--sand); }
+
+  .main-nav a.nav-agenda{
+    color: var(--white);
+    background: linear-gradient(120deg, var(--logo-navy), var(--logo-teal), var(--logo-navy));
+    background-size: 220% 100%;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    border-bottom-color: transparent;
+    animation: nav-agenda-shift 3.4s ease-in-out infinite, nav-agenda-pulse 2.1s ease-in-out infinite;
+  }
+  .main-nav a.nav-agenda:hover{
+    color: var(--white);
+    border-color: transparent;
+  }
+
+  @keyframes nav-agenda-shift{
+    0%, 100%{ background-position: 0% 50%; }
+    50%{ background-position: 100% 50%; }
+  }
+  @keyframes nav-agenda-pulse{
+    0%, 100%{ box-shadow: 0 6px 16px -6px rgba(11,30,82,0.5); transform: scale(1); }
+    50%{ box-shadow: 0 9px 22px -4px rgba(11,147,168,0.7); transform: scale(1.05); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .main-nav a.nav-agenda{ animation: none; }
+  }
 
   .nav-toggle{
     display: none;
@@ -306,7 +312,7 @@
   }
 
   .hero h1{
-    font-size: clamp(2rem, 3.6vw, 2.9rem);
+    font-size: clamp(1.75rem, 3.1vw, 2.55rem);
     font-weight: 600;
     max-width: 22ch;
   }
@@ -419,6 +425,11 @@
   }
 
   .hero-visual{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-photo-wrap{
     position: relative;
   }
 
@@ -445,7 +456,7 @@
   .hero-corner-stack{
     position: absolute;
     bottom: -1.6rem;
-    left: -1.6rem;
+    left: clamp(-4.2rem, -5vw, -3.6rem);
     width: 42%;
     display: flex;
     flex-direction: column;
@@ -471,6 +482,31 @@
     flex-shrink: 0;
   }
   .hero-badge p{ font-size: 0.72rem; font-weight: 600; color: var(--ink-soft); line-height: 1.25; }
+
+  .hero-dream-note{
+    margin-top: clamp(2.4rem, 6vw, 3.2rem);
+    background: linear-gradient(120deg, var(--logo-navy), var(--logo-teal));
+    color: var(--white);
+    border-radius: var(--radius-md);
+    padding: 1.3rem 1.4rem;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+  }
+  .hero-dream-note strong{
+    display: block;
+    font-family: var(--font-brand);
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    margin-bottom: 0.35rem;
+  }
+  .hero-dream-note span{
+    display: block;
+    font-family: var(--font-brand);
+    font-size: clamp(0.95rem, 1.7vw, 1.1rem);
+    font-weight: 500;
+    opacity: 0.92;
+  }
 
   .hero-photo-inset{
     width: 100%;
@@ -988,11 +1024,6 @@
     display: flex;
     align-items: center;
     gap: 0.6rem;
-  }
-  .footer-brand span{
-    font-family: var(--font-display);
-    font-weight: 600;
-    color: var(--ink);
   }
   footer .footer-meta{
     font-size: 0.82rem;
